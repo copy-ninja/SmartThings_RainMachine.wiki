@@ -1,12 +1,25 @@
 1. Log in to [SmartThings web-based IDE](https://graph.api.smartthings.com/)
 2. Go to My Device Types > New SmartDevice. Paste [RainMachine SmartDevice](https://raw.githubusercontent.com/copy-ninja/SmartThings_RainMachine/master/RainMachine.SmartDevice.groovy) script there. Click Publish > For Me
 3. Go to My SmartApps > New SmartApp. Paste [RainMachine SmartApp](https://raw.githubusercontent.com/copy-ninja/SmartThings_RainMachine/master/RainMachine.SmartApp.groovy) script there. Click Publish > For Me
-4. On your phone app, open up SmartThings App. Tap the + sign, browse to My Apps and install RainMachine
-![](http://smartthings.copyninja.net/smartthings/RainMachine/phone.image1.png)
-5. Furnish the required fields. Make sure you have [prerequisite](https://github.com/copy-ninja/SmartThings_RainMachine/wiki/Prerequisite) information. Port is 18080 in the example in prerequisite.
-![](http://smartthings.copyninja.net/smartthings/RainMachine/phone.image2.png)
-6. Select either Zones or Programs as devices. Example below is picking zones
-![](http://smartthings.copyninja.net/smartthings/RainMachine/phone.image3.png)![](http://smartthings.copyninja.net/smartthings/RainMachine/phone.image4.png)
-![](http://smartthings.copyninja.net/smartthings/RainMachine/phone.image5.png)
-7. All your zone/program should appear in Things section now
-![](http://smartthings.copyninja.net/smartthings/RainMachine/phone.image6.png)
+4. On your phone app, open up SmartThings App. Slide left to access the side menu. 
+5. Click on SmartApps, then RainMachine. 
+6. Furnish the required fields. Port is 80 in the example below.
+7. Select either Zones or Programs as devices. Example below is picking zones
+8. All your zone/program should appear in Things section now
+
+
+
+![](http://i.imgur.com/rrZqQpvl.png)
+***
+![](http://i.imgur.com/N1ofmAul.png)
+***
+![](http://i.imgur.com/Ufsrzuhl.png)
+***
+![](http://i.imgur.com/vqurQ2ll.png)
+***
+![](http://i.imgur.com/TKluo8cl.png)
+***
+![](http://i.imgur.com/7YzaG0F.png)
+***
+![](http://i.imgur.com/BcW5SFb.png)
+***
